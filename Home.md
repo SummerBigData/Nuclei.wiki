@@ -49,6 +49,26 @@ Here are a few more examples of the thresholded image and resulting components f
 
 [[/images/comps3-1.png|c3-1]]
 [[/images/comps3-2.png|c3-2]]
-[[/images/comps4-1.png|c4-1]]
+
+And another anomalous example:
+
 [[/images/comps4-2.png|c4-2]]
 [[/images/comps4-3.png|c4-3]]
+
+My first attempt at splitting possibly overlapping nuclei is to use the following method:
+
+1. Detect the corners of a connected component using a Harris corner detector
+2. Use those corners to find a convex hull of the cluster
+3. If the area of this hull does not equal the area of the cluster, there is likely overlapping nuclei
+4. Given 3, if you can find two corners that are not on the border of the convex hull, take the closest pair of those two points and chop the cluster on the line connecting these corners
+5. Repeat steps 1-4 on both of the resulting clusters
+
+The only part of this method that I have tested is the corner-detection part (step 1). Here are some examples of input images and their respective total masks (on the left) and total masks with corners marked in red (on the right):
+
+[[/images/corners-in.png|cin]]
+[[/images/corners-out.png|cout]]
+
+and one with a bigger cluster:
+
+[[/images/corners-in2.png|cin2]]
+[[/images/corners-out2.png|cout2]]
