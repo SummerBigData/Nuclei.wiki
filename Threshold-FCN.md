@@ -5,7 +5,7 @@ I mainly experimented with fully convolution neural networks or FCNs. The archit
 The first FCN I implemented was to transform the input images to the eroded total masks. Erosion simply erodes the borders of an image like so:
 
 [[/images/erode_ex1.png|ee1]]
-[[/images/erode_ex2.ong|ee2]]
+[[/images/erode_ex2.png|ee2]]
 
 The results of the initial network are shown in the following two examples:
 
