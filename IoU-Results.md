@@ -4,9 +4,9 @@ The metric used for segmentation is intersection over union (IoU). The metric ta
   
 I then calculated the mean IoU over all images for a variety of different FCN architectures:
 
-* Threshold FCN (1 conv layer): 0.157756
-* UNet-all (trained on all images): 0.302674
-* UNet-split (two different UNets): 0.529315
+* Threshold FCN (1 conv layer): **0.157756**
+* UNet-all (trained on all images): **0.302674**
+* UNet-split (two different UNets): **0.529315**
 
 # On black images:
 
