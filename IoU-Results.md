@@ -8,16 +8,23 @@ I then calculated the mean IoU over all images for a variety of different FCN ar
 * UNet-all (trained on all images): 0.302674
 * UNet-split (two different UNets): 0.529315
 
-On black images:
+# On black images:
 
+## With Unet-all:
+` IoU = 0.335427 `
+[[/images/iou_hist_black_all.png|ihba]]
+
+## With Unet-split:
 ` IoU = 0.612944 `  
 [[/images/iou_hist_black.png|ihb]]
 
-On white images:
+#On white images:
 
+## With Unet-all:
 ` IoU = 0.155509 `  
 [[/images/iou_hist_white_all.png|ihwa]]
   
+## White Unet-split:
 ` IoU = 0.285417`  
 [[/images/iou_hist_white_white.png|ihww]]
   
