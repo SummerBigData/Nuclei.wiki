@@ -19,7 +19,7 @@ Here is a visualization of the mask, convex hull, and the clusters of differing 
 Once the concave points have been clustered, I fit a polynomial to two sets of points, one from each cluster. Some of the results are promising:
 
 [[/images/splitting1.png|s1]]
-[[/images/splittin4.png|s4]]
+[[/images/splitting4.png|s4]]
 
 while the nature of the polynomial leads to "interesting" results when the cut is close to vertical:
 
