@@ -10,28 +10,28 @@ I then calculated the mean IoU over all images for a variety of different FCN ar
 
 # On black images:
 
-## With Unet-all:
+### With Unet-all:  
 ` IoU = 0.335427 `
 [[/images/iou_hist_black_all.png|ihba]]
 
-## With Unet-split:
+### With Unet-split:  
 ` IoU = 0.612944 `  
 [[/images/iou_hist_black.png|ihb]]
 
 #On white images:
 
-## With Unet-all:
+### With Unet-all:
 ` IoU = 0.155509 `  
 [[/images/iou_hist_white_all.png|ihwa]]
   
-## White Unet-split:
+### With Unet-split:
 ` IoU = 0.285417`  
 [[/images/iou_hist_white_white.png|ihww]]
   
-The histogram for the split UNet, where the highest performing black network is used on black images and the highest performing white network is used on white images is as follows:
-
-[[/images/iou_hist_split2.png|ihs]]
+#On all images:
   
-whereas the histogram for the single UNet trained on all images is as follows:
-
+### With Unet-all:
 [[/images/iou_hist_all2.png|iha]]
+    
+### With Unet-split:
+[[/images/iou_hist_split2.png|ihs]]
