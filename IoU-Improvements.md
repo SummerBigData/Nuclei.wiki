@@ -14,5 +14,5 @@ FOr the white U-Net, data augmentation was used. The augmentation method was a r
   
 ## Total:
 `IoU: 0.529315 -> 0.570561`
-[[/images/iou_hist_all2.png|iha]]
+[[/images/iou_hist_split2.png|ihs]]
 [[/images/iou_hist_curr_best_train.png|ihcbt]]
