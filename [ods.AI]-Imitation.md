@@ -24,4 +24,6 @@ My method for implementing this was to pick the nine largest masks from each inp
 [[/images/pmap_w.gif|pw]]
 [[/images/pmap_b.gif|pb]]
 
-Right now, to delete the masks, I am just filling them in with the mean pixel value of the entire image. It isn't perfect so if this method proves promising, I may put in some time to implement a better algorithm for this.
+Right now, to delete the masks, I am just filling them in with the mean pixel value of the entire image. It isn't perfect so if this method proves promising, I may put in some time to implement a better algorithm for this.  
+  
+The output for such a U-Net would be of shape `(x_in, y_in, 10)` after being passed through a softmax layer, there is a probability for each pixel to be either the background (0) or one of the nine masks (1-9).
